@@ -8,7 +8,18 @@
   sponsor: 'China Postdoctoral Science Foundation'
   status: '<strong>Completed Program</strong>'
   span: 2023.07 - 2025.08
-
+  
+- name: '<em>Research on sensing and forecasting adaptation of regional economic situation with high spatiotemporal resolution</em>'
+  cname: '高时空分辨率区域经济态势感知预测适配研究'
+  ctype: '国家重点研发计划子课题'
+  type: 'National Key Research and Development Program of China (Sub-Project)'
+  role: '<font color="red">Principle Investigator: 主持</font> (国家重点研发计划子课题)'
+  grant: '2023YFB3906804'
+  fundingamount: 'CNY 270000'
+  sponsor: 'Ministry of Science and Technology of the People’s Republic of China'
+  status: '<strong>Completed Program</strong>'
+  span: 2023.12 - 2026.11
+  
 - name: '<em>First Grade</em>'
   cname: '一档'
   ctype: '国家博士后科研业绩评估考核一档资助'
