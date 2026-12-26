@@ -19,10 +19,18 @@ permalink: /experience
 ## Employment Experience
 <a href="http://www.igsnrr.ac.cn/" target="_blank"> <img align="left" src="{{ site.url }}{{ site.baseurl }}/images/logo/IGSNRR.png" width="12%"  /></a>
 
-* <em>2025.09 - now</em>
+* <em>2026.12 - now</em>
+    - Associate Professor
+    - <strong>State Key Laboratory of Geographic Information Science and Technology</strong>, IGSNRR, Chinese Academy of Sciences, Beijing, China
+    - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a>
+<br>
+
+<a href="http://www.igsnrr.ac.cn/" target="_blank"> <img align="left" src="{{ site.url }}{{ site.baseurl }}/images/logo/IGSNRR.png" width="12%"  /></a>
+
+* <em>2025.09 - 2026.11</em>
     - Assistant Professor
     - <strong>State Key Laboratory of Geographic Information Science and Technology</strong>, IGSNRR, Chinese Academy of Sciences, Beijing, China
-    - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a> and <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/ysdw_fyjy/yjdw_zyyhjgj/202007/t20200730_5647814.html" target="_blank">A.P. Hengcai Zhang</a>
+    - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a>
 <br>
 
 <a href="http://www.igsnrr.ac.cn/" target="_blank"> <img align="left" src="{{ site.url }}{{ site.baseurl }}/images/logo/IGSNRR.png" width="12%"  /></a>
@@ -30,7 +38,7 @@ permalink: /experience
 * <em>2023.07 - 2025.08</em>
     - Postdoctoral Fellow in Geography
     - <strong>State Key Laboratory of Resources and Environmental Information System</strong>, IGSNRR, Chinese Academy of Sciences, Beijing, China
-    - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a> and <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/ysdw_fyjy/yjdw_zyyhjgj/202007/t20200730_5647814.html" target="_blank">A.P. Hengcai Zhang</a>
+    - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a>
 <br>
 
 ## Education Experience
