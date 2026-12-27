@@ -25,6 +25,7 @@ permalink: /experience
     - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a>
 <br>
 
+
 <a href="http://www.igsnrr.ac.cn/" target="_blank"> <img align="left" src="{{ site.url }}{{ site.baseurl }}/images/logo/IGSNRR.png" width="12%"  /></a>
 
 * <em>2025.09 - 2026.11</em>
@@ -33,6 +34,7 @@ permalink: /experience
     - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a>
 <br>
 
+
 <a href="http://www.igsnrr.ac.cn/" target="_blank"> <img align="left" src="{{ site.url }}{{ site.baseurl }}/images/logo/IGSNRR.png" width="12%"  /></a>
 
 * <em>2023.07 - 2025.08</em>
@@ -40,6 +42,7 @@ permalink: /experience
     - <strong>State Key Laboratory of Resources and Environmental Information System</strong>, IGSNRR, Chinese Academy of Sciences, Beijing, China
     - Supervisor: <a href="https://igsnrr.cas.cn/sourcedb/zw/zjrck/200906/t20090626_1842363.html" target="_blank">Prof. Feng Lu</a>
 <br>
+
 
 ## Education Experience
 
