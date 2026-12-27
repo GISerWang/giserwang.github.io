@@ -46,6 +46,22 @@
   Online: https://doi.org/10.1016/j.jag.2026.105175
   URL: https://giserwang.github.io/papers/JAG-2026-02-14.pdf
 
+- title: 'Uncertainty-aware precipitation nowcasting with diffusion model simulating precipitation evolution processes'
+  DOI: '10.1016/j.engappai.2026.115140'
+  REF: 'Jie Liu, Chuangwei Xu, Shiyuan Han*, Linye Song, <strong>Peixiao Wang</strong>, et al. Uncertainty-aware precipitation nowcasting with diffusion model simulating precipitation evolution processes[J]. <strong>Engineering Applications of Artificial Intelligence</strong>, 2026, 178:115140.  (<strong>SCI, Latest JCR Q1, Latest IF=5.1</strong>)'
+  TYPE: 'Journal Paper'
+  Year: 2026
+  Online: https://doi.org/10.1016/j.engappai.2026.115140
+  URL: https://giserwang.github.io/papers/EAAI-2026-08.pdf
+
+- title: 'A Survey on Tensor-Based Spatiotemporal Data Imputation: Knowledge Engineering Perspectives and Modeling Strategies'
+  DOI: '10.1109/TKDE.2026.3725791'
+  REF: 'Xiaoyue Luo, Shifen Cheng*, Yuxuan Liang, Zhengyang Zhou, <strong>Peixiao Wang</strong>, Feng Lu. A Survey on Tensor-Based Spatiotemporal Data Imputation: Knowledge Engineering Perspectives and Modeling Strategies[J]. <strong>IEEE Transactions on Knowledge and Data Engineering</strong>, 2026, 38(11):7211-7230.  (<strong>SCI, Latest JCR Q1, Latest IF=5.1</strong>)'
+  TYPE: 'Journal Paper'
+  Year: 2026
+  Online: https://doi.org/10.1109/TKDE.2026.3725791
+  URL: https://giserwang.github.io/papers/TKDE-2026-11.pdf
+  
 - title: 'Structure-aware multi-view urban representation learning with coordinated fusion and alignment'
   DOI: '10.1016/j.ipm.2026.104672'
   REF: 'Jinghui Wei, Sheng Wu, Shifen Cheng*, <strong>Peixiao Wang</strong>, Feng Lu. Structure-aware multi-view urban representation learning with coordinated fusion and alignment[J]. <strong>Information Processing and Management</strong>, 2026, 63:104672.  (<strong>SCI, Latest JCR Q1, Latest CAS D1, Latest IF=6.9</strong>)'
